@@ -3,3 +3,4 @@ __pycache__/
 out/
 *.db
 .pytest_cache/
+backup_temp_files/
